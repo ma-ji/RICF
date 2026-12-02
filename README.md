@@ -1,4 +1,4 @@
-# [_RICF2.0 is here!!!_](https://ma-ji.github.io/RICF2/)
+# [_RICF2.0 is here!!!_](https://ricf.download/)
 
 ## Research Infrastructure of Chinese Foundation 中国基金会研究基础数据库
 
